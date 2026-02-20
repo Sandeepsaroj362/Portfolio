@@ -1,4 +1,4 @@
-# 🚀 Sandeep Portfolio
+# Sandeep Portfolio
 
 A modern, fully animated developer portfolio built with **Next.js 14**, **TypeScript**, **Tailwind CSS**, and **Framer Motion**.
 
@@ -6,7 +6,7 @@ Designed for performance, responsiveness, SEO optimization, and smooth UI intera
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 - **Framework:** Next.js 14 (App Router)
 - **Language:** TypeScript
@@ -16,11 +16,11 @@ Designed for performance, responsiveness, SEO optimization, and smooth UI intera
 
 ---
 
-## 📦 Installation & Setup
+##  Installation & Setup
 
-### 1️⃣ Create Project Directory
+### 1 Create Project Directory
 
-⚠️ Do NOT run npm commands inside your Windows user folder.
+ Do NOT run npm commands inside your Windows user folder.
 
 ```bash
 mkdir C:\Projects\sandeep-portfolio
@@ -31,7 +31,7 @@ Copy all project files into this folder.
 
 ---
 
-### 2️⃣ Install Dependencies
+### 2️ Install Dependencies
 
 Make sure `package.json` exists inside the project folder, then run:
 
@@ -41,7 +41,7 @@ npm install
 
 ---
 
-### 3️⃣ Start Development Server
+### 3️ Start Development Server
 
 ```bash
 npm run dev
@@ -55,7 +55,7 @@ http://localhost:3000
 
 ---
 
-## ❌ Common Error
+## x Common Error
 
 If npm throws an error, ensure you're inside the project root.
 
@@ -73,7 +73,7 @@ All npm commands must be executed where `package.json` exists.
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 sandeep-portfolio/
@@ -108,7 +108,7 @@ sandeep-portfolio/
 
 ---
 
-## 🎨 Customization
+##  Customization
 
 ### Update Portfolio Content
 Edit:
@@ -168,7 +168,7 @@ src/app/globals.css
 
 ---
 
-## 🏗 Production Build
+##  Production Build
 
 Before deployment, verify build:
 
@@ -180,7 +180,7 @@ If the build completes successfully, the project is production-ready.
 
 ---
 
-## 🌍 Deployment (Vercel)
+##  Deployment (Vercel)
 
 Install Vercel CLI:
 
@@ -198,7 +198,7 @@ The CLI automatically detects the Next.js configuration.
 
 ---
 
-## 📈 Features
+##  Features
 
 - Fully Responsive Design
 - Smooth Page Animations
@@ -211,13 +211,13 @@ The CLI automatically detects the Next.js configuration.
 
 ---
 
-## 📄 License
+##  License
 
 This project is open-source and available under the MIT License.
 
 ---
 
-### 👨‍💻 Author
+### 👨‍ Author
 
-Sandeep Saroj  
+Sandeep  
 Full Stack Developer  
